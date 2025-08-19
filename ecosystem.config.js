@@ -40,14 +40,12 @@ const baseEnv = {
   LOG_DIR: "./logs",
   MAX_WORKERS: process.env.MAX_WORKERS || "4",
   REQUEST_TIMEOUT: process.env.REQUEST_TIMEOUT || "30",
-  WALLET_NAME: process.env.WALLET_NAME || "my_wallet"
+  WALLET_NAME: process.env.WALLET_NAME || "sn90-4"
 };
 
 // Configuration for miners
 const minerConfigs = [
-  { name: "miner_1", port: "8091", hotkey: "miner_1" },
-  { name: "miner_2", port: "8092", hotkey: "miner_2" },
-  { name: "miner_3", port: "8093", hotkey: "miner_3" }
+  { name: "sn90-145", port: "8091", hotkey: "default" }
 ];
 
 // Configuration for validators
